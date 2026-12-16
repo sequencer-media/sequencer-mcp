@@ -1,22 +1,23 @@
-# Sequencer for Claude
+# Sequencer Studio for Claude
 
 Create images, video and audio or edit Sequencer projects in Claude. This custom plugin includes the full Sequencer connector. The separate Sequencer Editor directory connector supports editing and can stay connected.
 
 ## Install
 
-In [Claude Plugins](https://claude.ai/plugins), choose **Add → Add marketplace**, enter `sequencer-media/sequencer-mcp` and add **Sequencer**. If you already added the plugin, continue with setup.
+In [Claude Plugins](https://claude.ai/plugins), choose **Add → Add marketplace**, enter `sequencer-media/sequencer-mcp` and add **Sequencer Studio**. If you already added the plugin, continue with setup.
 
-In Claude Code, install with the following command.
+In Claude Code, install with these commands.
 
 ```text
-/plugin install sequencer --marketplace sequencer-media/sequencer-mcp
+/plugin marketplace add sequencer-media/sequencer-mcp
+/plugin install sequencer-studio@sequencer-media
 ```
 
 ## Finish setup
 
 1. In this plugin, open **Finish setup** or **Connectors**. If Sequencer says **Connected**, skip to step 3.
 2. Choose **Add** or **Connect** and sign in to Sequencer. If the full connector is missing, [add it to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sequencer&connectorUrl=https%3A%2F%2Fmcp.sequencer.media%2F). Confirm the prefilled URL is `https://mcp.sequencer.media/`. On Team or Enterprise, an owner may need to add it first.
-3. In a new chat, enable Sequencer and run `/sequencer:setup` to check access without spending credits.
+3. In a new chat, enable Sequencer and run `/sequencer-studio:setup` to check access without spending credits.
 
 If asked for a sign-in method, choose OAuth and Automatic registration. In Claude Code, use `/mcp` to authenticate the bundled server.
 
