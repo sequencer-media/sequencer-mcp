@@ -12,6 +12,18 @@
 
 Available tools and models are discovered from the hosted server. Some operations consume Sequencer credits and require the user's approval and sufficient account balance.
 
+## Install in Claude
+
+In [Claude Plugins](https://claude.ai/plugins), choose **Add → Add marketplace** and enter the following repository name.
+
+```text
+sequencer-media/sequencer-mcp
+```
+
+Choose **Sequencer → Add**, then open **Finish setup** or **Connectors** and sign in. If Sequencer is already connected, you can start a chat. Run `/sequencer:setup` to check access without generating media.
+
+This marketplace is maintained by Sequencer. The [Sequencer plugin](plugins/sequencer) connects to the full service. The separate [Sequencer Editor](https://claude.ai/directory/sequencer-editor) listing supports editing existing projects.
+
 ## Connect
 
 Sequencer is a hosted MCP server using **Streamable HTTP** and **OAuth**.
@@ -53,7 +65,7 @@ For generation, have the assistant select an available model, quote the complete
 
 ## Registry and support
 
-This repository contains public connection documentation and the registry manifest for the hosted Sequencer service.
+This repository contains the Claude plugin, connection documentation and the registry manifest for the hosted Sequencer service.
 
 - Registry name: `media.sequencer/sequencer`
 - MCP endpoint: [mcp.sequencer.media](https://mcp.sequencer.media/)
