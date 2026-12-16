@@ -1,10 +1,10 @@
 {
-  "name": "sequencer",
-  "displayName": "Sequencer",
-  "version": "1.1.1",
+  "name": "sequencer-studio",
+  "displayName": "Sequencer Studio",
+  "version": "1.1.2",
   "description": "Create images, video and audio, plan costs and edit Sequencer projects in Claude. Connect your Sequencer account to get started.",
   "author": {
-    "name": "Sequencer",
+    "name": "Sequencer Studio",
     "url": "https://sequencer.media"
   },
   "homepage": "https://sequencer.media/plugin?source=claude",

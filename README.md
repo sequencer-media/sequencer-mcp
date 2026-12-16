@@ -20,9 +20,9 @@ In [Claude Plugins](https://claude.ai/plugins), choose **Add → Add marketplace
 sequencer-media/sequencer-mcp
 ```
 
-Choose **Sequencer → Add**, then open **Finish setup** or **Connectors** and sign in. If Sequencer is already connected, you can start a chat. Run `/sequencer:setup` to check access without generating media.
+Choose **Sequencer Studio → Add**, then open **Finish setup** or **Connectors** and sign in. If Sequencer is already connected, you can start a chat. Run `/sequencer-studio:setup` to check access without generating media.
 
-This marketplace is maintained by Sequencer. The [Sequencer plugin](plugins/sequencer) connects to the full service. The separate [Sequencer Editor](https://claude.ai/directory/sequencer-editor) listing supports editing existing projects.
+This marketplace is maintained by Sequencer. The [Sequencer Studio plugin](plugins/sequencer) connects to the full service. The separate [Sequencer Editor](https://claude.ai/directory/sequencer-editor) listing supports editing existing projects.
 
 ## Connect
 
