@@ -1,0 +1,16 @@
+{
+  "name": "sequencer",
+  "displayName": "Sequencer",
+  "version": "1.1.1",
+  "description": "Create images, video and audio, plan costs and edit Sequencer projects in Claude. Connect your Sequencer account to get started.",
+  "author": {
+    "name": "Sequencer",
+    "url": "https://sequencer.media"
+  },
+  "homepage": "https://sequencer.media/plugin?source=claude",
+  "privacyPolicyUrl": "https://sequencer.media/privacy-policy",
+  "license": "MIT",
+  "repository": "https://github.com/sequencer-media/sequencer-mcp",
+  "mcpServers": "./.mcp.json",
+  "icon": "./.claude-plugin/icon.png"
+}
